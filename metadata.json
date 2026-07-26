@@ -1,0 +1,6 @@
+{
+  "name": "WearLink",
+  "description": "Companion web platform for WearLink smartwatch ecosystem featuring soft spatial UI, live metrics, device pairing, and device management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
